@@ -1,0 +1,28 @@
+# ---- Keil 编译产物 ----
+keil/Objects/
+keil/Listings/
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.dep
+*.iex
+*.htm
+
+# ---- Keil 用户本地配置（含本机路径/用户名）----
+*.uvguix.*
+*.uvoptx
+JLinkLog.txt
+JLinkSettings.ini
+Event.dot
+EventRecorderStub.scvd
+
+# ---- 生成文件 ----
+README.html
+*.bak
+
+# ---- 个人打包脚本 ----
+删除目标文件*.bat
